@@ -1,0 +1,154 @@
+{
+  "foods": [
+    {
+      "id": 1,
+      "name": "Paneer Tikka",
+      "category": "Starters",
+      "price": 229,
+      "rating": 4.6,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500&q=80",
+      "description": "Char-grilled cottage cheese marinated in smoky spiced yogurt."
+    },
+    {
+      "id": 2,
+      "name": "Chicken 65",
+      "category": "Starters",
+      "price": 259,
+      "rating": 4.5,
+      "veg": false,
+      "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500&q=80",
+      "description": "Deep-fried curry-leaf chicken bites, fiery and tangy."
+    },
+    {
+      "id": 3,
+      "name": "Corn Cheese Balls",
+      "category": "Starters",
+      "price": 189,
+      "rating": 4.3,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=500&q=80",
+      "description": "Crisp-fried sweet corn and cheese, served with chipotle mayo."
+    },
+    {
+      "id": 4,
+      "name": "Butter Chicken",
+      "category": "Main Course",
+      "price": 349,
+      "rating": 4.8,
+      "veg": false,
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500&q=80",
+      "description": "Tandoori chicken simmered in a velvety tomato-butter gravy."
+    },
+    {
+      "id": 5,
+      "name": "Paneer Butter Masala",
+      "category": "Main Course",
+      "price": 299,
+      "rating": 4.6,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500&q=80",
+      "description": "Cottage cheese cubes in a rich, mildly sweet tomato gravy."
+    },
+    {
+      "id": 6,
+      "name": "Hyderabadi Biryani",
+      "category": "Main Course",
+      "price": 329,
+      "rating": 4.9,
+      "veg": false,
+      "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500&q=80",
+      "description": "Slow-dum-cooked basmati rice layered with marinated meat."
+    },
+    {
+      "id": 7,
+      "name": "Dal Makhani",
+      "category": "Main Course",
+      "price": 249,
+      "rating": 4.4,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1626132647523-66f2bf4b7e31?w=500&q=80",
+      "description": "Black lentils slow-simmered overnight with butter and cream."
+    },
+    {
+      "id": 8,
+      "name": "Margherita Pizza",
+      "category": "Pizza",
+      "price": 279,
+      "rating": 4.5,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=500&q=80",
+      "description": "Classic wood-fired base with tomato, mozzarella and basil."
+    },
+    {
+      "id": 9,
+      "name": "Peri-Peri Chicken Pizza",
+      "category": "Pizza",
+      "price": 349,
+      "rating": 4.6,
+      "veg": false,
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500&q=80",
+      "description": "Spicy peri-peri chicken, onions and bell peppers on a crisp base."
+    },
+    {
+      "id": 10,
+      "name": "Farmhouse Pizza",
+      "category": "Pizza",
+      "price": 309,
+      "rating": 4.4,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=500&q=80",
+      "description": "Loaded with capsicum, onion, tomato, and mushroom."
+    },
+    {
+      "id": 11,
+      "name": "Gulab Jamun",
+      "category": "Desserts",
+      "price": 99,
+      "rating": 4.7,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1601303516534-bf0b1eb70d55?w=500&q=80",
+      "description": "Warm milk-solid dumplings soaked in cardamom sugar syrup."
+    },
+    {
+      "id": 12,
+      "name": "Chocolate Brownie",
+      "category": "Desserts",
+      "price": 149,
+      "rating": 4.6,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&q=80",
+      "description": "Fudgy dark chocolate brownie, served warm with a molten core."
+    },
+    {
+      "id": 13,
+      "name": "Masala Chai",
+      "category": "Beverages",
+      "price": 59,
+      "rating": 4.5,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1597318181409-cf64d0b5d8a2?w=500&q=80",
+      "description": "Strong-brewed spiced tea, simmered with milk and ginger."
+    },
+    {
+      "id": 14,
+      "name": "Mango Lassi",
+      "category": "Beverages",
+      "price": 89,
+      "rating": 4.6,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1626200419199-391ae4be7a41?w=500&q=80",
+      "description": "Chilled yogurt blended with sweet Alphonso mango pulp."
+    },
+    {
+      "id": 15,
+      "name": "Fresh Lime Soda",
+      "category": "Beverages",
+      "price": 69,
+      "rating": 4.2,
+      "veg": true,
+      "image": "https://images.unsplash.com/photo-1437418747212-8d9709afab22?w=500&q=80",
+      "description": "Sparkling soda with fresh lime, a pinch of salt and mint."
+    }
+  ]
+}
